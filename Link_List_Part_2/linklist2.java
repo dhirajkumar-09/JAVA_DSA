@@ -12,6 +12,7 @@ public class linklist2 {
         }
     }
 
+
     public static Node head;
     public static Node tail;
     public static int size = 0;
