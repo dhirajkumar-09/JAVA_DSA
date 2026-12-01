@@ -15,7 +15,7 @@ public class link_list {
     public static Node head;
     public static Node tail;
     public static int size = 0;
-
+    //Creating link list through manually , scratched
     // Add at First
     public void addFirst(int data) {
         Node newNode = new Node(data);
