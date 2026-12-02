@@ -1,14 +1,14 @@
 # Java DSA Learning Repository
 
-A clean, topic-wise collection of Java programs, practice problems, and concise revision PDFs covering my Data Structures & Algorithms (DSA) learning journey in Java — organized sequentially from **Java Basics** up to **LinkedList**.
+A clean, topic-wise collection of Java programs, practice problems, and concise revision PDFs covering my Data Structures & Algorithms (DSA) learning journey in Java — organized sequentially from **Java Basics** up to **Stacks**.
 
 ---
 
 ## Learning Progress
 
-- **Current Milestone:** Completed up to **LinkedList** (12 topics studied)
-- **Original Java Programs:** 19 `.java` files organized across 12 topic folders
-- **Revision Notes:** 12 topic-wise revision PDFs + 2 original reference PDFs
+- **Current Milestone:** Completed up to **Stacks (Part 1)** (14 topics studied)
+- **Original Java Programs:** 21 `.java` files organized across 14 topic folders
+- **Revision Notes:** 14 topic-wise revision PDFs + 2 original reference PDFs
 
 | # | Topic | Status | Programs |
 | :-: | :--- | :---: | :---: |
@@ -23,7 +23,9 @@ A clean, topic-wise collection of Java programs, practice problems, and concise 
 | 09 | [Divide & Conquer](./DivideConquer/) | Completed | 2 |
 | 10 | [Backtracking](./Backtracking/) | Completed | 1 |
 | 11 | [ArrayList](./ArrayList/) | Completed | 1 |
-| 12 | [LinkList](./LinkList/) | Completed (Current) | 1 |
+| 12 | [LinkList](./LinkList/) | Completed | 1 |
+| 13 | [Link_List_Part_2](./Link_List_Part_2/) | Completed | 1 |
+| 14 | [Stacks](./Stacks/) | Completed (Current) | 1 |
 
 ---
 
@@ -43,6 +45,8 @@ A clean, topic-wise collection of Java programs, practice problems, and concise 
 | 10 | [Backtracking](./Backtracking/) | [Backtracking_Revision.pdf](./Backtracking/Backtracking_Revision.pdf) | [`backtracking.java`](./Backtracking/backtracking.java) |
 | 11 | [ArrayList](./ArrayList/) | [ArrayList_Revision.pdf](./ArrayList/ArrayList_Revision.pdf) | [`Array_list.java`](./ArrayList/Array_list.java) |
 | 12 | [LinkList](./LinkList/) | [LinkList_Revision.pdf](./LinkList/LinkList_Revision.pdf) | [`link_list.java`](./LinkList/link_list.java) |
+| 13 | [Link_List_Part_2](./Link_List_Part_2/) | [Link_List_Part_2_Revision.pdf](./Link_List_Part_2/Link_List_Part_2_Revision.pdf) | [`linklist2.java`](./Link_List_Part_2/linklist2.java) |
+| 14 | [Stacks](./Stacks/) | [Stacks_Revision.pdf](./Stacks/Stacks_Revision.pdf) | [`stacks.java`](./Stacks/stacks.java) |
 
 ---
 
@@ -117,6 +121,16 @@ A clean, topic-wise collection of Java programs, practice problems, and concise 
 - **Java Programs:**
   - [`link_list.java`](./LinkList/link_list.java) — Singly LinkedList implementation: Node definition, `addFirst`, `addLast`, `addMiddle`, `print`, `removefirst`, `removeLast`, `iterationSearch`, `recurssiveSearch`, in-place 3-pointer `reverse`, `delete_Nth_Node_from_end`, `findMiddle` (slow-fast pointers), and `checkPalindrome`.
 
+### 13. [Link_List_Part_2](./Link_List_Part_2/)
+- **Revision PDF:** [Link_List_Part_2_Revision.pdf](./Link_List_Part_2/Link_List_Part_2_Revision.pdf)
+- **Java Programs:**
+  - [`linklist2.java`](./Link_List_Part_2/linklist2.java) — Cycle Detection (`is_Circular` via Floyd's Tortoise & Hare), `removeCycle` (including head-cycle edge case), Java Collections Framework `LinkedList<Integer>`, and in-place Merge Sort on Linked Lists (`getMid`, `merge`, `mergesort`).
+
+### 14. [Stacks](./Stacks/)
+- **Revision PDF:** [Stacks_Revision.pdf](./Stacks/Stacks_Revision.pdf)
+- **Java Programs:**
+  - [`stacks.java`](./Stacks/stacks.java) — Stack implementations using `ArrayList` and `LinkedList` (`Stack2`), Java Collections Framework `Stack`, recursive `pushatbottom`, `reverse_string`, in-place recursive `reverse_stack`, and Stock Span Problem (`stackspan` using monotonic stack).
+
 ---
 
 ## How to Run a Java File
@@ -126,8 +140,8 @@ A clean, topic-wise collection of Java programs, practice problems, and concise 
   javac 04_Arrays/array2.java
   java -cp 04_Arrays array2
   ```
-- **Packaged files** (`DivideConquer`, `Backtracking`, `ArrayList`, `LinkList`) — compile and run from the repository root:
+- **Packaged files** (`DivideConquer`, `Backtracking`, `ArrayList`, `LinkList`, `Link_List_Part_2`, `Stacks`) — compile and run from the repository root:
   ```bash
-  javac LinkList/link_list.java
-  java LinkList.link_list
+  javac Stacks/stacks.java
+  java Stacks.stacks
   ```
