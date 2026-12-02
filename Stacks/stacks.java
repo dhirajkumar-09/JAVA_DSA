@@ -178,6 +178,7 @@ public class stacks {
 //            stack2.pop();
 //        }
 
+        //
 //        java.util.Stack<Integer> stack2 = new java.util.Stack<>();
 //        stack2.push(1);
 //        stack2.push(2);
