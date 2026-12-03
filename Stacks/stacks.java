@@ -1,4 +1,3 @@
-
 package Stacks;
 import java.util.*;
 public class stacks {
@@ -153,6 +152,8 @@ public class stacks {
     }
 
 
+    //Next grater element
+
     void main() {
         // Stack using ArrayList
 //        Stack stack = new Stack();
@@ -207,5 +208,27 @@ public class stacks {
         for(int i=0;i<stocks.length;i++){
             System.out.print(span[i]+" ");
         }
+        System.out.println();
+        int arr[]={6,8,0,1,3};
+        java.util.Stack<Integer> stack4 = new java.util.Stack<>();
+        int nextGreater[]=new int[arr.length];
+        for(int i=arr.length-1;i>=0;i--){
+           //while loop
+            while(!stack4.isEmpty() && arr[stack4.peek()]<=arr[i]){
+                stack4.pop();
+            }
+           //if-else
+            if(stack4.isEmpty()){
+                nextGreater[i]=-1;
+            }else{
+                nextGreater[i]=arr[stack4.peek()];
+            }
+           //push in stack4
+            stack4.push(i);
+        }
+        for(int i=0;i<arr.length;i++){
+            System.out.print(nextGreater[i]+" ");
+        }
+        System.out.println();
     }
 }
