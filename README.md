@@ -1,135 +1,86 @@
 # Java DSA Learning Repository
 
-A clean, topic-wise collection of Java programs, practice problems, and concise revision PDFs covering my Data Structures & Algorithms (DSA) learning journey in Java — organized sequentially from **Java Basics** up to **Stacks**.
+A clean, topic-wise collection of Java programs, practice problems, and dedicated **per-file code & algorithm PDF notes** covering my Data Structures & Algorithms (DSA) learning journey in Java — organized sequentially from **Java Basics** up to **Stacks**.
 
 ---
 
 ## Learning Progress
 
 - **Current Milestone:** Completed up to **Stacks (Part 1)** (14 topics studied)
-- **Original Java Programs:** 21 `.java` files organized across 14 topic folders
-- **Revision Notes:** 14 topic-wise revision PDFs + 2 original reference PDFs
+- **Java Programs:** 21 `.java` files organized across 14 topic folders
+- **Study Notes PDFs:** 21 dedicated per-file PDF notes (one for every `.java` file, covering complete working code, step-by-step approaches, dry runs, and complexity) + 2 original reference PDFs
 
-| # | Topic | Status | Programs |
-| :-: | :--- | :---: | :---: |
-| 01 | [Java Basics](./01_Java_Basics/) | Completed | 2 |
-| 02 | [Loops & Patterns](./02_Loops_and_Patterns/) | Completed | 3 |
-| 03 | [Functions](./03_Functions/) | Completed | 1 |
-| 04 | [Arrays](./04_Arrays/) | Completed | 2 |
-| 05 | [Sorting](./05_Sorting/) | Completed | 1 |
-| 06 | [Strings](./06_Strings/) | Completed | 3 |
-| 07 | [Bit Manipulation](./07_Bit_Manipulation/) | Completed | 1 |
-| 08 | [Recursion](./08_Recursion/) | Completed | 1 |
-| 09 | [Divide & Conquer](./DivideConquer/) | Completed | 2 |
-| 10 | [Backtracking](./Backtracking/) | Completed | 1 |
-| 11 | [ArrayList](./ArrayList/) | Completed | 1 |
-| 12 | [LinkList](./LinkList/) | Completed | 1 |
-| 13 | [Link_List_Part_2](./Link_List_Part_2/) | Completed | 1 |
-| 14 | [Stacks](./Stacks/) | Completed (Current) | 1 |
-
----
-
-## Topic-Wise Folder Index & Revision PDFs
-
-| # | Topic Folder | Revision PDF | Java Programs |
-| :-: | :--- | :--- | :--- |
-| 01 | [01_Java_Basics](./01_Java_Basics/) | [Java_Basics_Revision.pdf](./01_Java_Basics/Java_Basics_Revision.pdf) | [`Java_basic.java`](./01_Java_Basics/Java_basic.java), [`calculator.java`](./01_Java_Basics/calculator.java) |
-| 02 | [02_Loops_and_Patterns](./02_Loops_and_Patterns/) | [Loops_and_Patterns_Revision.pdf](./02_Loops_and_Patterns/Loops_and_Patterns_Revision.pdf) | [`loop.java`](./02_Loops_and_Patterns/loop.java), [`nested_loop.java`](./02_Loops_and_Patterns/nested_loop.java), [`pattern.java`](./02_Loops_and_Patterns/pattern.java) |
-| 03 | [03_Functions](./03_Functions/) | [Functions_Revision.pdf](./03_Functions/Functions_Revision.pdf) | [`function.java`](./03_Functions/function.java) |
-| 04 | [04_Arrays](./04_Arrays/) | [Arrays_Revision.pdf](./04_Arrays/Arrays_Revision.pdf) | [`array.java`](./04_Arrays/array.java), [`array2.java`](./04_Arrays/array2.java) |
-| 05 | [05_Sorting](./05_Sorting/) | [Sorting_Revision.pdf](./05_Sorting/Sorting_Revision.pdf) | [`sorting.java`](./05_Sorting/sorting.java) |
-| 06 | [06_Strings](./06_Strings/) | [Strings_Revision.pdf](./06_Strings/Strings_Revision.pdf) | [`String_DSA.java`](./06_Strings/String_DSA.java), [`StringDemo.java`](./06_Strings/StringDemo.java), [`String_question.java`](./06_Strings/String_question.java) |
-| 07 | [07_Bit_Manipulation](./07_Bit_Manipulation/) | [Bit_Manipulation_Revision.pdf](./07_Bit_Manipulation/Bit_Manipulation_Revision.pdf) | [`Bit_Manipulation.java`](./07_Bit_Manipulation/Bit_Manipulation.java) |
-| 08 | [08_Recursion](./08_Recursion/) | [Recursion_Revision.pdf](./08_Recursion/Recursion_Revision.pdf) | [`recurrslec.java`](./08_Recursion/recurrslec.java) |
-| 09 | [DivideConquer](./DivideConquer/) | [DivideConquer_Revision.pdf](./DivideConquer/DivideConquer_Revision.pdf) | [`divideandconquer.java`](./DivideConquer/divideandconquer.java), [`quicksort.java`](./DivideConquer/quicksort.java) |
-| 10 | [Backtracking](./Backtracking/) | [Backtracking_Revision.pdf](./Backtracking/Backtracking_Revision.pdf) | [`backtracking.java`](./Backtracking/backtracking.java) |
-| 11 | [ArrayList](./ArrayList/) | [ArrayList_Revision.pdf](./ArrayList/ArrayList_Revision.pdf) | [`Array_list.java`](./ArrayList/Array_list.java) |
-| 12 | [LinkList](./LinkList/) | [LinkList_Revision.pdf](./LinkList/LinkList_Revision.pdf) | [`link_list.java`](./LinkList/link_list.java) |
-| 13 | [Link_List_Part_2](./Link_List_Part_2/) | [Link_List_Part_2_Revision.pdf](./Link_List_Part_2/Link_List_Part_2_Revision.pdf) | [`linklist2.java`](./Link_List_Part_2/linklist2.java) |
-| 14 | [Stacks](./Stacks/) | [Stacks_Revision.pdf](./Stacks/Stacks_Revision.pdf) | [`stacks.java`](./Stacks/stacks.java) |
+| # | Topic Folder | Programs | Notes PDFs |
+| :-: | :--- | :---: | :--- |
+| 01 | [01_Java_Basics](./01_Java_Basics/) | 2 | [Java_basic_Notes.pdf](./01_Java_Basics/Java_basic_Notes.pdf), [calculator_Notes.pdf](./01_Java_Basics/calculator_Notes.pdf) |
+| 02 | [02_Loops_and_Patterns](./02_Loops_and_Patterns/) | 3 | [loop_Notes.pdf](./02_Loops_and_Patterns/loop_Notes.pdf), [nested_loop_Notes.pdf](./02_Loops_and_Patterns/nested_loop_Notes.pdf), [pattern_Notes.pdf](./02_Loops_and_Patterns/pattern_Notes.pdf) |
+| 03 | [03_Functions](./03_Functions/) | 1 | [function_Notes.pdf](./03_Functions/function_Notes.pdf) |
+| 04 | [04_Arrays](./04_Arrays/) | 2 | [array_Notes.pdf](./04_Arrays/array_Notes.pdf), [array2_Notes.pdf](./04_Arrays/array2_Notes.pdf) |
+| 05 | [05_Sorting](./05_Sorting/) | 1 | [sorting_Notes.pdf](./05_Sorting/sorting_Notes.pdf) |
+| 06 | [06_Strings](./06_Strings/) | 3 | [String_DSA_Notes.pdf](./06_Strings/String_DSA_Notes.pdf), [StringDemo_Notes.pdf](./06_Strings/StringDemo_Notes.pdf), [String_question_Notes.pdf](./06_Strings/String_question_Notes.pdf) |
+| 07 | [07_Bit_Manipulation](./07_Bit_Manipulation/) | 1 | [Bit_Manipulation_Notes.pdf](./07_Bit_Manipulation/Bit_Manipulation_Notes.pdf) |
+| 08 | [08_Recursion](./08_Recursion/) | 1 | [recurrslec_Notes.pdf](./08_Recursion/recurrslec_Notes.pdf) |
+| 09 | [DivideConquer](./DivideConquer/) | 2 | [divideandconquer_Notes.pdf](./DivideConquer/divideandconquer_Notes.pdf), [quicksort_Notes.pdf](./DivideConquer/quicksort_Notes.pdf) |
+| 10 | [Backtracking](./Backtracking/) | 1 | [backtracking_Notes.pdf](./Backtracking/backtracking_Notes.pdf) |
+| 11 | [ArrayList](./ArrayList/) | 1 | [Array_list_Notes.pdf](./ArrayList/Array_list_Notes.pdf) |
+| 12 | [LinkList](./LinkList/) | 1 | [link_list_Notes.pdf](./LinkList/link_list_Notes.pdf) |
+| 13 | [Link_List_Part_2](./Link_List_Part_2/) | 1 | [linklist2_Notes.pdf](./Link_List_Part_2/linklist2_Notes.pdf) |
+| 14 | [Stacks](./Stacks/) | 1 | [stacks_Notes.pdf](./Stacks/stacks_Notes.pdf) |
 
 ---
 
-## Programs by Topic
+## Programs & File-Wise Notes by Topic
 
 ### 1. [01_Java_Basics](./01_Java_Basics/)
-- **Revision PDF:** [Java_Basics_Revision.pdf](./01_Java_Basics/Java_Basics_Revision.pdf)
 - **Additional Reference:** [Reading Material _ Operator Precedence.pdf](./01_Java_Basics/Reading%20Material%20_%20Operator%20Precedence.pdf)
-- **Java Programs:**
-  - [`Java_basic.java`](./01_Java_Basics/Java_basic.java) — Boilerplate output, `Scanner` input, type promotion, pre/post increment, logical & assignment operators, `if-else` income tax slab, and `switch-case`.
-  - [`calculator.java`](./01_Java_Basics/calculator.java) — Interactive CLI calculator supporting `+`, `-`, `*`, and `/` using `switch-case`.
+- [`Java_basic.java`](./01_Java_Basics/Java_basic.java) &rarr; [Java_basic_Notes.pdf](./01_Java_Basics/Java_basic_Notes.pdf) — Boilerplate output, `Scanner` input, type promotion, pre/post increment, logical & assignment operators, `if-else` income tax slab, and `switch-case`.
+- [`calculator.java`](./01_Java_Basics/calculator.java) &rarr; [calculator_Notes.pdf](./01_Java_Basics/calculator_Notes.pdf) — Interactive CLI calculator supporting `+`, `-`, `*`, and `/` using `switch-case` with divide-by-zero safety.
 
 ### 2. [02_Loops_and_Patterns](./02_Loops_and_Patterns/)
-- **Revision PDF:** [Loops_and_Patterns_Revision.pdf](./02_Loops_and_Patterns/Loops_and_Patterns_Revision.pdf)
-- **Java Programs:**
-  - [`loop.java`](./02_Loops_and_Patterns/loop.java) — `for`, `while`, and `do-while` loops, digit counting, number reversal, `break` usage, and prime number check.
-  - [`nested_loop.java`](./02_Loops_and_Patterns/nested_loop.java) — Number half-pyramid, inverted star triangle, and continuous character pyramid.
-  - [`pattern.java`](./02_Loops_and_Patterns/pattern.java) — Hollow rectangle, inverted half-pyramid, Floyd's triangle, 0-1 triangle, butterfly pattern, solid rhombus, and hollow rhombus.
+- [`loop.java`](./02_Loops_and_Patterns/loop.java) &rarr; [loop_Notes.pdf](./02_Loops_and_Patterns/loop_Notes.pdf) — `for`, `while`, and `do-while` loops, even sum, digit count & reversal, `break` sentinel loop, and brute vs optimal prime check.
+- [`nested_loop.java`](./02_Loops_and_Patterns/nested_loop.java) &rarr; [nested_loop_Notes.pdf](./02_Loops_and_Patterns/nested_loop_Notes.pdf) — Number half-pyramid, inverted star triangle, and continuous character pyramid.
+- [`pattern.java`](./02_Loops_and_Patterns/pattern.java) &rarr; [pattern_Notes.pdf](./02_Loops_and_Patterns/pattern_Notes.pdf) — Hollow rectangle, inverted rotated half-pyramid, Floyd's triangle, 0-1 triangle, butterfly pattern, solid rhombus, and hollow rhombus.
 
 ### 3. [03_Functions](./03_Functions/)
-- **Revision PDF:** [Functions_Revision.pdf](./03_Functions/Functions_Revision.pdf)
-- **Java Programs:**
-  - [`function.java`](./03_Functions/function.java) — Static methods, factorial, binomial coefficient (`nCr`), method overloading, optimized prime checking (`O(√n)`), primes in range, and binary ↔ decimal conversions.
+- [`function.java`](./03_Functions/function.java) &rarr; [function_Notes.pdf](./03_Functions/function_Notes.pdf) — Static methods, factorial, binomial coefficient (`nCr`), method overloading, optimized prime checking (`O(√n)`), primes in range, and binary ↔ decimal conversions.
 
 ### 4. [04_Arrays](./04_Arrays/)
-- **Revision PDF:** [Arrays_Revision.pdf](./04_Arrays/Arrays_Revision.pdf)
-- **Java Programs:**
-  - [`array.java`](./04_Arrays/array.java) — Binary search, in-place array reversal, and printing array pairs.
-  - [`array2.java`](./04_Arrays/array2.java) — Maximum subarray sum using brute force (`O(n³)`), prefix sum (`O(n²)`), and Kadane's algorithm (`O(n)`).
+- [`array.java`](./04_Arrays/array.java) &rarr; [array_Notes.pdf](./04_Arrays/array_Notes.pdf) — Binary search, in-place two-pointer reversal, printing pairs, and printing all subarrays.
+- [`array2.java`](./04_Arrays/array2.java) &rarr; [array2_Notes.pdf](./04_Arrays/array2_Notes.pdf) — Maximum subarray sum using brute force (`O(n³)`), prefix sum (`O(n²)`), and Kadane's algorithm (`O(n)`).
 
 ### 5. [05_Sorting](./05_Sorting/)
-- **Revision PDF:** [Sorting_Revision.pdf](./05_Sorting/Sorting_Revision.pdf)
-- **Java Programs:**
-  - [`sorting.java`](./05_Sorting/sorting.java) — Bubble Sort, Selection Sort, Insertion Sort, and Counting Sort.
+- [`sorting.java`](./05_Sorting/sorting.java) &rarr; [sorting_Notes.pdf](./05_Sorting/sorting_Notes.pdf) — Bubble Sort, Selection Sort, Insertion Sort, and Counting Sort with pass-by-pass dry runs.
 
 ### 6. [06_Strings](./06_Strings/)
-- **Revision PDF:** [Strings_Revision.pdf](./06_Strings/Strings_Revision.pdf)
-- **Java Programs:**
-  - [`String_DSA.java`](./06_Strings/String_DSA.java) — Starter string program.
-  - [`StringDemo.java`](./06_Strings/StringDemo.java) — Palindrome check, shortest path (`N/S/E/W`), string comparison (`==` vs `.equals()`), substring, lexicographically largest string, `StringBuilder`, title-case conversion, and string compression.
-  - [`String_question.java`](./06_Strings/String_question.java) — String reversal, palindrome check, vowel & consonant counts, anagram check, character frequency array, first non-repeating character, and word count.
+- [`String_DSA.java`](./06_Strings/String_DSA.java) &rarr; [String_DSA_Notes.pdf](./06_Strings/String_DSA_Notes.pdf) — Starter string program, String Constant Pool & core API cheat sheet.
+- [`StringDemo.java`](./06_Strings/StringDemo.java) &rarr; [StringDemo_Notes.pdf](./06_Strings/StringDemo_Notes.pdf) — Palindrome check, shortest path (`N/S/E/W`), `==` vs `.equals()`, substring, largest string (`.compareTo()`), `StringBuilder`, title-case conversion, and string compression.
+- [`String_question.java`](./06_Strings/String_question.java) &rarr; [String_question_Notes.pdf](./06_Strings/String_question_Notes.pdf) — String reversal, palindrome check, vowel & consonant counts, anagram check, target char count, 26-slot frequency array, first non-repeating character, and word count.
 
 ### 7. [07_Bit_Manipulation](./07_Bit_Manipulation/)
-- **Revision PDF:** [Bit_Manipulation_Revision.pdf](./07_Bit_Manipulation/Bit_Manipulation_Revision.pdf)
 - **Practice Sheet:** [Practice Questions.pdf](./07_Bit_Manipulation/Practice%20Questions.pdf)
-- **Java Programs:**
-  - [`Bit_Manipulation.java`](./07_Bit_Manipulation/Bit_Manipulation.java) — Bitwise operators, `getIthBit`, `setIthBit`, `clearIthBit`, `updateIthBit`, `clearIbits`, `clearIbitrange`, `is_power_of_two`, `countSetbits`, and `fastExpo`.
+- [`Bit_Manipulation.java`](./07_Bit_Manipulation/Bit_Manipulation.java) &rarr; [Bit_Manipulation_Notes.pdf](./07_Bit_Manipulation/Bit_Manipulation_Notes.pdf) — Bitwise operators, `getIthBit`, `setIthBit`, `clearIthBit`, `updateIthBit`, `clearIbits`, `clearIbitrange`, `is_power_of_two`, `countSetbits`, and `fastExpo`.
 
 ### 8. [08_Recursion](./08_Recursion/)
-- **Revision PDF:** [Recursion_Revision.pdf](./08_Recursion/Recursion_Revision.pdf)
-- **Java Programs:**
-  - [`recurrslec.java`](./08_Recursion/recurrslec.java) — Decreasing/increasing print, factorial, sum of natural numbers, Fibonacci numbers, sorted array check, first & last occurrence, and power `x^n`.
+- [`recurrslec.java`](./08_Recursion/recurrslec.java) &rarr; [recurrslec_Notes.pdf](./08_Recursion/recurrslec_Notes.pdf) — Decreasing/increasing print, factorial, sum of natural numbers (loop vs recursion), Fibonacci numbers, sorted array check, first & last occurrence, and power `x^n` (`O(n)` & `O(log n)`).
 
 ### 9. [DivideConquer](./DivideConquer/)
-- **Revision PDF:** [DivideConquer_Revision.pdf](./DivideConquer/DivideConquer_Revision.pdf)
-- **Java Programs:**
-  - [`divideandconquer.java`](./DivideConquer/divideandconquer.java) — Merge Sort (`O(n log n)`).
-  - [`quicksort.java`](./DivideConquer/quicksort.java) — Quick Sort using pivot & partition.
+- [`divideandconquer.java`](./DivideConquer/divideandconquer.java) &rarr; [divideandconquer_Notes.pdf](./DivideConquer/divideandconquer_Notes.pdf) — Merge Sort (`O(n log n)`) recursion tree, merge buffer, and copy-back mechanics.
+- [`quicksort.java`](./DivideConquer/quicksort.java) &rarr; [quicksort_Notes.pdf](./DivideConquer/quicksort_Notes.pdf) — Quick Sort using Lomuto pivot & partition with step-by-step dry run and worst-case analysis.
 
 ### 10. [Backtracking](./Backtracking/)
-- **Revision PDF:** [Backtracking_Revision.pdf](./Backtracking/Backtracking_Revision.pdf)
-- **Java Programs:**
-  - [`backtracking.java`](./Backtracking/backtracking.java) — Array backtracking (`changeArr`), string subsets, permutations, N-Queens solver & solution counter, and Grid Ways.
+- [`backtracking.java`](./Backtracking/backtracking.java) &rarr; [backtracking_Notes.pdf](./Backtracking/backtracking_Notes.pdf) — Array backtracking (`changeArr`), string subsets, permutations, N-Queens solver & counter, and Grid Ways (recursive vs math formula).
 
 ### 11. [ArrayList](./ArrayList/)
-- **Revision PDF:** [ArrayList_Revision.pdf](./ArrayList/ArrayList_Revision.pdf)
-- **Java Programs:**
-  - [`Array_list.java`](./ArrayList/Array_list.java) — `ArrayList` operations, `swap`, `Collections.sort`, multi-dimensional `ArrayList`, Container With Most Water (brute force & 2-pointer), Pair Sum 1 (brute force & 2-pointer), and Pair Sum 2 (rotated sorted 2-pointer).
+- [`Array_list.java`](./ArrayList/Array_list.java) &rarr; [Array_list_Notes.pdf](./ArrayList/Array_list_Notes.pdf) — `ArrayList` operations, `swap`, multi-dimensional `ArrayList`, Container With Most Water (brute vs 2-pointer), Pair Sum 1 (brute vs 2-pointer), and Pair Sum 2 (rotated sorted modular 2-pointer).
 
 ### 12. [LinkList](./LinkList/)
-- **Revision PDF:** [LinkList_Revision.pdf](./LinkList/LinkList_Revision.pdf)
-- **Java Programs:**
-  - [`link_list.java`](./LinkList/link_list.java) — Singly LinkedList implementation: Node definition, `addFirst`, `addLast`, `addMiddle`, `print`, `removefirst`, `removeLast`, `iterationSearch`, `recurssiveSearch`, in-place 3-pointer `reverse`, `delete_Nth_Node_from_end`, `findMiddle` (slow-fast pointers), and `checkPalindrome`.
+- [`link_list.java`](./LinkList/link_list.java) &rarr; [link_list_Notes.pdf](./LinkList/link_list_Notes.pdf) — Singly LinkedList Node, `addFirst`, `addLast`, `addMiddle`, `print`, `removefirst`, `removeLast`, `iterationSearch`, `recurssiveSearch`, 3-pointer `reverse`, `delete_Nth_Node_from_end`, `findMiddle`, and `checkPalindrome`.
 
 ### 13. [Link_List_Part_2](./Link_List_Part_2/)
-- **Revision PDF:** [Link_List_Part_2_Revision.pdf](./Link_List_Part_2/Link_List_Part_2_Revision.pdf)
-- **Java Programs:**
-  - [`linklist2.java`](./Link_List_Part_2/linklist2.java) — Cycle Detection (`is_Circular` via Floyd's Tortoise & Hare), `removeCycle` (including head-cycle edge case), Java Collections Framework `LinkedList<Integer>`, and in-place Merge Sort on Linked Lists (`getMid`, `merge`, `mergesort`).
+- [`linklist2.java`](./Link_List_Part_2/linklist2.java) &rarr; [linklist2_Notes.pdf](./Link_List_Part_2/linklist2_Notes.pdf) — Floyd's cycle detection (`is_Circular`), `removeCycle` (including head-cycle edge case), Java Collections Framework `LinkedList`, and Merge Sort on Linked Lists (`getMid`, `merge`, `mergesort`).
 
 ### 14. [Stacks](./Stacks/)
-- **Revision PDF:** [Stacks_Revision.pdf](./Stacks/Stacks_Revision.pdf)
-- **Java Programs:**
-  - [`stacks.java`](./Stacks/stacks.java) — Stack implementations using `ArrayList` and `LinkedList` (`Stack2`), Java Collections Framework `Stack`, recursive `pushatbottom`, `reverse_string`, in-place recursive `reverse_stack`, and Stock Span Problem (`stackspan` using monotonic stack).
+- [`stacks.java`](./Stacks/stacks.java) &rarr; [stacks_Notes.pdf](./Stacks/stacks_Notes.pdf) — Custom Stack using `ArrayList` and `LinkedList` (`Stack2`), recursive `pushatbottom`, `reverse_string`, in-place recursive `reverse_stack`, and Stock Span Problem (`stackspan` using monotonic stack).
 
 ---
 
