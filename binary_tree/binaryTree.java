@@ -78,15 +78,65 @@ public class binaryTree {
                 }
             }
         }
+        // find height
+        public static int height(Node root){
+            if(root==null){
+                return 0;
+            }
+            int left=height(root.left);
+            int right=height(root.right);
+            return Math.max(left,right)+1;
+        }
+
+
+        //Count of Nodes
+         public static int count(Node root){
+            if(root==null){
+                return 0;
+            }
+            int leftCount=count(root.left);
+            int rightCount=count(root.right);
+            return leftCount+rightCount+1;
+         }
+
+
+         //Sum Of Nodes
+        public static int sum(Node root){
+            if(root==null){
+                return 0;
+            }
+            int leftSum=sum(root.left);
+            int rightSum=sum(root.right);
+            return leftSum+rightSum+root.data;
+        }
+
+
+        //Diameter
+        public static int diameter(Node root){
+            if(root==null){
+                return 0;
+            }
+            int leftDiameter=diameter(root.left);
+            int rightDiameter=diameter(root.right);
+            int leftHight=height(root.left);
+            int rightHight=height(root.right);
+            int selfDiameter=leftHight+rightHight+1;
+            return Math.max(selfDiameter,Math.max(leftDiameter,rightDiameter));
+        }
     }
     void main(){
         int nodes[]={1,2,4,-1,-1,5,-1,-1,3,-1,6,-1,-1};
         BinaryTree tree=new BinaryTree();
         Node root=tree.buildTree(nodes);
-        System.out.println(root.data+" ");
-        tree.preorder(root);
-        tree.inorder(root);
-        tree.postorder(root);
-        tree.levelorder(root);
+//        System.out.println(root.data+" ");
+//        tree.preorder(root);
+//        tree.inorder(root);
+//        tree.postorder(root);
+//        tree.levelorder(root);
+        System.out.println(tree.height(root));
+        System.out.println(tree.count(root));
+        System.out.println(tree.sum(root));
+        System.out.println(tree.diameter(root));
     }
+
 }
